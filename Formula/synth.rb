@@ -1,25 +1,25 @@
 class Synth < Formula
   desc "Terminal coding agent for local and hosted models"
   homepage "https://github.com/synth-sh/synth"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     url "https://github.com/synth-sh/synth/releases/download/v#{version}/synth-#{version}-aarch64-macos.tar.gz"
-    sha256 "cd6744793d813f351e715b87aeae7ac1e8ef4734b41a4b5d564e89c68daf0cc1"
+    sha256 "a461278e89a3b9a4a30e5462a6788339bd1674ad8cea0884670c12fb3c49c25c"
   end
 
   on_linux do
     on_arm do
       url "https://github.com/synth-sh/synth/releases/download/v#{version}/synth-#{version}-aarch64-linux-musl.tar.gz"
-      sha256 "08ce36b1236e2f40536dea717ab4f5f591566a1d51d67751dd23300f117be0e7"
+      sha256 "b370f1153ef6384484ee8564a030800c9bf90e3d5f8569c7ce5684c7c3534444"
     end
 
     on_intel do
       url "https://github.com/synth-sh/synth/releases/download/v#{version}/synth-#{version}-x86_64-linux-musl.tar.gz"
-      sha256 "5e282d3fbdcb30e2ce9241e22645040a3b310ec8907e02f5a5c6fe565e025497"
+      sha256 "cb70ad4e0eb67253c40083dc4ac1f402688869c065032e33c8de1ebd9b46232b"
     end
   end
 
